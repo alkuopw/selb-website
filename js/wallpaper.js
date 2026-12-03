@@ -133,7 +133,7 @@ const imageFiles = [
   "0130.jpg",
   "131.jpg",
   "132.jpg",
-  "133.jpg".
+  "133.jpg",
   "1335.jpg",
   "134.png",
   "135.jpg",
@@ -147,7 +147,6 @@ const imageFiles = [
   "143.jpg",
   "144.jpg",
   "145.jpg",
-
   "146.jpg",
   "147.jpg",
   "148.jpg",
@@ -159,7 +158,6 @@ const imageFiles = [
   "154.jpg",
   "155.jpg",
   "156.jpg",
-
   "157.jpg",
   "158.jpg",
   "159.png",
